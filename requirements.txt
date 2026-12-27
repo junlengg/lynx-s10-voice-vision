@@ -1,0 +1,5 @@
+numpy>=1.26
+onnxruntime>=1.17
+opencv-python-headless>=4.9
+# On the robot only: ROS 2 Jazzy (rclpy, sensor_msgs, nav_msgs) and the
+# sherpa-onnx runtime, installed by scripts/fetch_assets.sh + install_on_robot.sh

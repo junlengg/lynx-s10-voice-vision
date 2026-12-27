@@ -1,0 +1,24 @@
+[Unit]
+Description=S10 wake-word listener (S10 -> stand up / sit down)
+After=sound.target network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=user
+Environment=VOICE_PREFIX=/var/opt/robot/data/voice-ctl
+Environment=ROBOT_IP=<motion-host-ip>
+Environment=AUDIO_SOURCE=shm
+Environment=SHM_SOCKET=/dev/shm/media/shm_audio_sock
+Environment=PLAY_DEVICE=plughw:0,0
+Environment=FIND_DISABLED=1
+WorkingDirectory=/var/opt/robot/data/voice-ctl/s10
+ExecStart=/usr/bin/python3 /var/opt/robot/data/voice-ctl/s10/wake_test.py
+Restart=on-failure
+RestartSec=10
+Nice=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

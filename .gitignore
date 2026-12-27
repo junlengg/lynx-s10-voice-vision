@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# models and weights are downloaded, never committed
+models/
+dist/
+*.onnx
+*.rknn
+*.gguf
+*.bin
+*.wav
+# certificates and secrets
+certs/
+*.key
+*.pem
+*.crt
+.env
