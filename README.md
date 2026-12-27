@@ -4,6 +4,8 @@ Voice commands, offline Q&A, camera-based person search and a supervised
 person-following prototype for the DEEP Robotics Lynx S10 (山猫) quadruped.
 Everything runs on the robot's own board: no laptop and no remote controller.
 
+<p align="center"><img src="docs/lynx-s10-demo.gif" width="240" alt="Voice command: the S10 finds a person and turns to face him"></p>
+
 Built during a 10-week robotics software internship at DEEP Robotics,
 Hangzhou (Oct–Dec 2026). Not affiliated with or endorsed by DEEP Robotics.
 No vendor SDK, documentation, binaries or models are included.
